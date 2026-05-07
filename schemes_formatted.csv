@@ -1,0 +1,43 @@
+id,title,description,category,eligibility,benefits,application_process,required_documents,official_website,contact_info,status,benefit_amount,created_at,updated_at,state,last_date_to_apply
+5c4c9dca-4fed-40fd-8e9b-5883e51752ba,Pradhan Mantri Kisan Samman Nidhi,The scheme aims to supplement the financial needs of all landholding farmers' families by procuring various inputs to ensure proper crop health and appropriate yields. Under the scheme an amount of ₹ 6000/- per year is released by the Central Government online directly into the bank accounts of the eligible farmers under Direct Benefit Transfer mode.,"Agriculture,Rural & Environment","All landholding farmers' families, which have cultivable land holding in their names are eligible to get benefit under the scheme.","Financial benefit of Rs. 6000 per annum per family payable in three equal installments of Rs 2000 each, every four months.","Step 1: Prerequisites: Aadhaar Card, Landholding paper, Savings bank account
+Step 2: VLE fills in farmer registration details
+Step 3: VLE fills in Land details
+Step 4: Upload supporting documents
+Step 5: Self-declaration and save
+Step 6: Make payment through CSC ID
+Step 7: Check Beneficiary status","Aadhaar Card, Landholding papers, Bank account details",https://pmkisan.gov.in/,"PM-Kisan Helpline: 1800115526, Toll-free: 155261",active,6000,2025-08-18 06:50:38.246992+00,2025-08-18 06:50:38.246992+00,Ministry Of Agriculture and Farmers Welfare,2025-12-31
+693c9777-6c80-4be3-b72b-6595d5000f2d,Prime Minister's Fellowship for Doctoral Research,"A prestigious initiative of the Science and Engineering Research Board (SERB), Department of Science & Technology, Government of India towards the advancement of university research engagements in line with industry requirements.","Science, IT & Communications","- Indian citizen
+- Full-time PhD scholar in recognized Indian university/institute
+- PhD registration within 14 months of application
+- Valid industry partner
+- Innovative research topic with industrial application
+- Willing to work with supporting company
+- Not drawing any other fellowship","Full-time PhD scholars get double the JRF/SRF fellowship amount. One-half from government, one-half from partner company. Up to 100 new scholarships annually.","Step 1: Register on portal
+Step 2: Submit application online
+Step 3: Download Call for Proposal
+Step 4: Secure industry partnership
+Step 5: Collect digital documents
+Step 6: Fill online application
+Step 7: Submit application","PhD registration proof, Academic certificates, Industry partnership documents, Research proposal",https://www.primeministerfellowshipscheme.in/about-the-scheme,"PM Fellowship Secretariat, FICCI, Federation House, Tansen Marg, New Delhi - 110001",active,Double JRF/SRF amount,2025-08-30 07:16:20.929258+00,2025-08-30 07:16:20.929258+00,Ministry Of Science And Technology,2025-12-31
+7dae3e17-f320-4342-8ee4-2312bd6d3a58,Pradhan Mantri Matsya Sampada Yojana: Medium Scale Ornamental Fish Rearing Unit (Fresh Water) - Haryana,"A scheme component under PMMSY implemented by Fisheries Department, Haryana to promote ornamental fish farming as a sustainable livelihood option.","Science, IT & Communications","- Haryana resident
+- Valid Parivar Pehchan Patra (Family ID)
+- Minimum 150 sq. meters vacant land with water supply
+- Land ownership or 7-year registered lease","Project Cost: ₹8,00,000/- per unit
+Subsidy: 40% for General, 60% for SC/Women beneficiaries","Register on Antyodaya-SARAL Portal, login, select scheme, fill application form and submit","Parivar Pehchan Patra, Land ownership documents, Aadhaar card, Bank account details",https://saralharyana.gov.in/,"Email: saral.haryana@gov.in, Helpline: 0172-3968400",active,"8,00,000",2025-08-30 07:16:16.828429+00,2025-08-30 07:16:16.828429+00,Haryana,2025-12-31
+809bedf0-7766-41cf-b921-c22a1c321c7a,Pradhan Mantri Matsya Sampada Yojana: Medium Scale Ornamental Fish Rearing Unit (Fresh Water) - Haryana,"A scheme component under PMMSY implemented by Fisheries Department, Haryana to promote ornamental fish farming as a sustainable livelihood option.","Science, IT & Communications","- Haryana resident
+- Valid Parivar Pehchan Patra (Family ID)
+- Minimum 150 sq. meters vacant land with water supply
+- Land ownership or 7-year registered lease","Project Cost: ₹8,00,000/- per unit
+Subsidy: 40% for General, 60% for SC/Women beneficiaries","Register on Antyodaya-SARAL Portal, login, select scheme, fill application form and submit","Parivar Pehchan Patra, Land ownership documents, Aadhaar card, Bank account details",https://saralharyana.gov.in/,"Email: saral.haryana@gov.in, Helpline: 0172-3968400",active,"8,00,000",2025-08-29 17:25:02.014929+00,2025-08-29 17:25:02.014929+00,Haryana,2025-12-31
+87318946-5c4c-443a-a48c-762b7b413953,Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship,"A Scholarship Scheme by the Department of Higher Education, Ministry of Education to provide financial assistance to meritorious students from poor families pursuing higher studies. Scholarships awarded based on Higher Secondary/Class 12th Board Examination results.",Education,"- Minimum 80% marks in Class 12th for Science streams, 75% for others
+- Family income below ₹8 lakh per annum
+- Pursuing regular courses in recognized colleges/universities
+- Not availing any other scholarship","Graduation: ₹12,000 per annum
+3rd year professional courses: ₹18,000 per annum
+4th/5th year professional courses: ₹24,000 per annum
+Postgraduate: ₹12,000 per annum","Apply through National Scholarship Portal (NSP)
+Step 1: Register on NSP
+Step 2: Fill application form with academic details
+Step 3: Upload required documents
+Step 4: Submit application
+Step 5: Track application status","Class 12th marksheet, Domicile certificate, Income certificate, Aadhaar card, Bank passbook, College admission proof, Fee receipt",https://www.scholarships.gov.in/,"Email: scholarship-dhe@nic.in, Phone: 011-24363344",active,"12,000-24,000 per annum",2025-08-18 06:50:38.246992+00,2025-08-18 06:50:38.246992+00,All India,2025-12-31
